@@ -1,7 +1,7 @@
 # User Manager Dashboard
 
 A modern React dashboard application for managing users with authentication, CRUD operations, dark mode, and responsive UI.
-
+## Live Demo  https://user-manager-dashboard.netlify.app/
 ---
 
 ## 🚀 Features
